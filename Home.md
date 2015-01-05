@@ -4,5 +4,6 @@
 
 
 * [Working with GitHub](https://github.com/WestpacCXTeam/Starter-Pack/wiki/git-and-GitHub)
-* Working with tools
+* Collaborating
+* Tools
 * etc...
