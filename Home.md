@@ -1,7 +1,7 @@
-## Welcome to the Starter-Pack wiki
+Welcome to the Starter-Pack wiki
+================================
 
-# Content
-
+## Content
 
 * [Working with GitHub](https://github.com/WestpacCXTeam/Starter-Pack/wiki/git-and-GitHub)
 * [Collaborating](https://github.com/WestpacCXTeam/Starter-Pack/wiki/collaborating)
