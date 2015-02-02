@@ -1,4 +1,4 @@
-FED recruitment test
+FED recruitment assessment
 ====================
 
 > This test gives you an insight into how we work. It touches on all the technologies we are using day to day.
