@@ -1,7 +1,7 @@
-Global Experience Model orientation
-===================================
+FED recruitment test
+====================
 
-> This page tries to help you get up in running asap. It gives you an insight into what and how we work and what the requirements are.
+> This test gives you an insight into how we work. It touches on all the technologies we are using day to day.
 
 
 ## Step by step
@@ -26,4 +26,4 @@ Global Experience Model orientation
 _Make sure you setup is brand agnostic so setup a settings less file with variables._
 
 
-If you have any questions please launch and [issue](https://github.com/WestpacCXTeam/Starter-Pack/issues)
+We are happy to support you while you work on this test. If you have any questions please launch an [issue](https://github.com/WestpacCXTeam/Starter-Pack/issues) here on GitHub.
