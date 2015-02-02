@@ -3,7 +3,7 @@ Welcome to the Starter-Pack wiki
 
 ## Content
 
-1. [FED test](https://github.com/WestpacCXTeam/Starter-Pack/wiki/FED-recruitment-test)
+1. [FED recruitment test](https://github.com/WestpacCXTeam/Starter-Pack/wiki/FED-recruitment-test)
 
 1. [Working with GitHub](https://github.com/WestpacCXTeam/Starter-Pack/wiki/git-and-GitHub)
 
