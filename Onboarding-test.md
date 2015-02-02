@@ -3,7 +3,7 @@ Onboarding Test
 
 > Please fork this repository and create the following design for all four brands:  
 
-![Design to be recreated](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)
+[![Design to be recreated](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)
 
 
 ## Tools
