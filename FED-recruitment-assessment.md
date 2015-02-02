@@ -6,6 +6,8 @@ FED recruitment assessment
 
 ## Step by step
 
+1. Login or Sign up into your GitHub account.
+
 1. Fork [this repo](https://github.com/WestpacCXTeam/Starter-Pack) and pull it to your computer.  
   _To learn more about GitHub and how forking works: [click here](https://help.github.com/articles/fork-a-repo/)_
 
