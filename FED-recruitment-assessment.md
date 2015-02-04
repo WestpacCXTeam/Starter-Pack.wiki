@@ -23,9 +23,9 @@ The following skills are required to work with the Starter Pack and the GUI:
 * [x] Working with json formats  
   _([package.json](https://docs.npmjs.com/files/package.json), Mocks)_
 * [x] Working with HTML5 and CSS3, JS  
-  _(semantic markup, naming, best practise)_
+  _([semantic markup](https://docs.webplatform.org/wiki/Main_Page), [CSS tricks](http://css-tricks.com/), [best practise](http://codepen.io/))_
 * [x] Working with webfonts  
-  _(embedding, referencing)_
+  _([embedding](http://www.fontspring.com/support/installing_webfonts), [referencing](http://www.fontspring.com/support/troubleshooting/style-linking?utm_source=fontsquirrel.com&utm_medium=help_link&utm_campaign=style_linking_explained))_
 
 
 ## Step by step
