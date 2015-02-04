@@ -21,7 +21,7 @@ The following skills are required to work with the Starter Pack and the GUI:
 * [x] Working with JavaScript, jQuery and optionally Angular  
   _([Bootstrap API](http://getbootstrap.com/javascript/), [jQuery](http://api.jquery.com/), [Angular](https://angularjs.org/))_
 * [x] Working with json formats  
-  _([package.json](https://docs.npmjs.com/files/package.json), Mocks))_
+  _([package.json](https://docs.npmjs.com/files/package.json), Mocks)_
 * [x] Working with HTML5 and CSS3, JS  
   _(semantic markup, naming, best practise)_
 * [x] Working with webfonts  
