@@ -7,9 +7,9 @@ Welcome to the Starter-Pack wiki
 
 1. [Working with GitHub](https://github.com/WestpacCXTeam/Starter-Pack/wiki/git-and-GitHub)
 
-1. [Collaborating](https://github.com/WestpacCXTeam/Starter-Pack/wiki/collaborating)
-
 1. [Styleguide](https://github.com/WestpacCXTeam/Starter-Pack/wiki/Styleguide)
+
+1. [Collaborating](https://github.com/WestpacCXTeam/Starter-Pack/wiki/collaborating)
 
 1. [Tools](https://github.com/WestpacCXTeam/Starter-Pack/wiki/tools)
 
