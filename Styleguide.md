@@ -80,7 +80,7 @@ parent-name-child-name
 
 **Parent class names should be repeated for nested elements**
 
-_E.g. [parent]-[child]-[subchild]_
+> _E.g. [parent]-[child]-[subchild]_
 
 ```css
 .maps
