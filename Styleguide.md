@@ -6,6 +6,7 @@ Styleguide
 
 # Content
 * [General](#general)
+* [HTML](#html)
 * [Less](#less)
 * [Javascript](#javascript)
 * [Angular](#angular)
@@ -22,6 +23,30 @@ Styleguide
 * Use as much whitespace as you can to make code human readable
 * Use comments and extensively document your code
 * Encode all your documents in UTF8
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# HTML
+
+**Write semantic HTML5**
+
+> Use buttons for javascript functions, not links.
+
+*Right:*
+
+```HTML
+<button class="action-btn js-action">Click here!</button
+```
+
+*Wrong:*
+
+```HTML
+<a href="javascript:void(0);" onClick="action()">Click here!</a>
+```
+
+_Note the above example also seperates concerns between model and view by using `js-` classes._
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -108,9 +133,9 @@ parent-name-child-name
 # Javascript
 
 
-**Use Semicolons**
+**Use Semicolons, Commas**
 
-> Use semicolons wherever you can to help make each line reusable. Even though Javascript does not require a semicolon on it's last declaration,
+> Use semicolons and commas wherever you can to help make each line reusable. Even though Javascript does not require a semicolon on it's last declaration,
 > including it gives you the ability to move each line everywhere without worrying about trailing elements.
 
 *Right*
