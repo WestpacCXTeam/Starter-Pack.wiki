@@ -30,7 +30,58 @@ Styleguide
 
 # HTML
 
-**Write semantic HTML5**
+**Semantics**
+
+> HTML5 provides us with lots of semantic elements aimed to describe precisely the content. Make sure you benefit from its rich vocabulary.
+
+*Right*
+
+```html
+<main>
+	<article>
+		<header>
+			<h1>Blog post</h1>
+			<p>Published: <time datetime="2015-02-21">21st Feb, 2015</time></p>
+		</header>
+		<p>…</p>
+	</article>
+</main>
+```
+
+*Wrong*
+
+```html
+<div id="main">
+	<div class="article">
+		<div class="header">
+			<h1>Blog post</h1>
+			<p>Published: <span>21st Feb, 2015</span></p>
+		</div>
+		<p>…</p>
+	</div>
+</div>
+```
+
+> Make sure you understand the semantic of the elements you're using. It's worse to use a semantic
+> element in a wrong way than staying neutral.
+
+*Right*
+
+```html
+<h1>
+	<img alt=Company src=logo.png>
+</h1>
+```
+
+*Wrong*
+
+```html
+<h1>
+	<figure>
+		<img alt=Company src=logo.png>
+	</figure>
+</h1>
+```
 
 > Use buttons for javascript functions, not links.
 
@@ -47,6 +98,116 @@ Styleguide
 ```
 
 _Note the above example also seperates concerns between model and view by using `js-` classes._
+
+**Brevity**
+
+> Keep your code terse. Forget about your old XHTML habits.
+
+*Right*
+
+```html
+<!doctype html>
+<html lang=en>
+	<meta charset=utf-8>
+	<title>Contact</title>
+	<link rel=stylesheet href=style.css>
+
+	<h1>Contact me</h1>
+	<input type=email placeholder=you@email.com required>
+	<script src=main.js></script>
+</html>
+```
+
+*Wrong*
+
+```html
+<!doctype html>
+<html lang=en>
+	<head>
+		<meta http-equiv=Content-Type content="text/html; charset=utf-8" />
+		<title>Contact</title>
+		<link rel=stylesheet href=style.css type=text/css />
+	</head>
+	<body>
+		<h1>Contact me</h1>
+		<input type=email placeholder=you@email.com required=required />
+		<script src=main.js type=text/javascript></script>
+	</body>
+</html>
+```
+
+**Accessibility**
+
+> Accessibility shouldn't be an afterthought. You don't have to be a WCAG expert to improve your
+> website, you can start immediately by fixing the little things that make a huge difference, such as:
+
+> * learning to use the `alt` attribute properly
+> * making sure your links and buttons are marked as such (no `<div class=button>` atrocities)
+> * not relying exclusively on colors to communicate information
+> * explicitly labelling form controls
+
+*Right*
+
+```html
+<h1><img alt="My Company, Inc." src="logo.png"></h1>
+```
+
+*Wrong*
+
+```html
+<h1><img alt="Logo" src="logo.png"></h1>
+```
+
+**Language**
+
+> While defining the language and character encoding is optional, it's recommended to always declare
+> both at document level, even if they're specified in your HTTP headers. Favor UTF-8 over any other
+> character encoding.
+
+*Right*
+
+```html
+<!doctype html>
+<html lang=en>
+	<meta charset=utf-8>
+	<title>Hello, world.</title>
+</html>
+```
+
+*Wrong*
+
+```html
+<!doctype html>
+<title>Hello, world.</title>
+```
+
+**Performance**
+
+> Unless there's a valid reason for loading your scripts before your content, don't block the
+> rendering of your page. If your style sheet is heavy, isolate the styles that are absolutely
+> required initially and defer the loading of the secondary declarations in a separate style sheet.
+> Two HTTP requests is significantly slower than one, but the perception of speed is the most
+> important factor.
+
+*Right*
+
+```html
+<!doctype html>
+<meta charset=utf-8>
+<title>Hello, world.</title>
+<p>...</p>
+<script src=analytics.js></script>
+```
+
+*Wrong*
+
+```html
+<!doctype html>
+<meta charset=utf-8>
+<script src=analytics.js></script>
+<title>Hello, world.</title>
+<p>...</p>
+```
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
