@@ -24,6 +24,8 @@ Styleguide
 * Use comments and extensively document your code
 * Encode all your documents in UTF8
 
+**[⬆ back to top](#content)**
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -48,9 +50,9 @@ Styleguide
 </main>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <div id="main">
 	<div class="article">
 		<div class="header">
@@ -73,9 +75,9 @@ Styleguide
 </h1>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <h1>
 	<figure>
 		<img alt=Company src=logo.png>
@@ -85,15 +87,15 @@ Styleguide
 
 > Use buttons for javascript functions, not links.
 
-*Right:*
+*Right*
 
 ```HTML
 <button class="action-btn js-action">Click here!</button
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```HTML
+```none
 <a href="javascript:void(0);" onClick="action()">Click here!</a>
 ```
 
@@ -118,9 +120,9 @@ _Note the above example also seperates concerns between model and view by using 
 </html>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <!doctype html>
 <html lang=en>
 	<head>
@@ -152,9 +154,9 @@ _Note the above example also seperates concerns between model and view by using 
 <h1><img alt="My Company, Inc." src="logo.png"></h1>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <h1><img alt="Logo" src="logo.png"></h1>
 ```
 
@@ -174,9 +176,9 @@ _Note the above example also seperates concerns between model and view by using 
 </html>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <!doctype html>
 <title>Hello, world.</title>
 ```
@@ -199,15 +201,17 @@ _Note the above example also seperates concerns between model and view by using 
 <script src=analytics.js></script>
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```html
+```none
 <!doctype html>
 <meta charset=utf-8>
 <script src=analytics.js></script>
 <title>Hello, world.</title>
 <p>...</p>
 ```
+
+**[⬆ back to top](#content)**
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -221,7 +225,7 @@ _Note the above example also seperates concerns between model and view by using 
 
 > Use class names that are as short as possible but as long as necessary.
 
-*Right:*
+*Right*
 
 ```css
 .navigation
@@ -231,9 +235,9 @@ _Note the above example also seperates concerns between model and view by using 
 .maps
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```css
+```none
 .nav
 .atr
 .a
@@ -242,16 +246,16 @@ _Note the above example also seperates concerns between model and view by using 
 
 **Classes are all lower case**
 
-*Right:*
+*Right*
 
 ```css
 .headeline
 .mapbox
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```css
+```none
 .headLine
 .mapsBox
 ```
@@ -287,6 +291,8 @@ parent-name-child-name
 
 **Never attach CSS rules to `js-` classes**
 
+**[⬆ back to top](#content)**
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -314,9 +320,9 @@ target: {
 },
 ```
 
-*Wrong*
+*:heavy_exclamation_mark: Wrong*
 
-```javascript
+```none
 target: {
 	files: [
 		'**/*.js'
@@ -342,15 +348,15 @@ _Consider this [scientific research][http://news.ycombinator.com/item?id=1547647
 
 > Use single quotes, unless you are writing JSON.
 
-*Right:*
+*Right*
 
 ```js
 var foo = 'bar';
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var foo = "bar";
 ```
 
@@ -359,7 +365,7 @@ var foo = "bar";
 
 > Your opening braces go on the same line as the statement.
 
-*Right:*
+*Right*
 
 ```js
 if(true) {
@@ -367,9 +373,9 @@ if(true) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 if(true)
 {
 	console.log('losing');
@@ -381,7 +387,7 @@ if(true)
 
 > Your opening braces go on the same line as the statement.
 
-*Right:*
+*Right*
 
 ```js
 if(true) {
@@ -393,9 +399,9 @@ for(i = 0; i < 5; i++) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 if (true) {
 	console.log('winning');
 }
@@ -412,7 +418,7 @@ _Also note the whitspace in the for loop declaration_
 
 > Declare one variable per var statement, it makes it easier to re-order the lines.
 
-*Right:*
+*Right*
 
 ```js
 var keys   = ['foo', 'bar'];
@@ -425,9 +431,9 @@ while(keys.length) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var keys = ['foo', 'bar'],
 		values = [23, 42],
 		object = {},
@@ -445,15 +451,15 @@ while(keys.length) {
 > Variables, properties and function names should use `lowerCamelCase`. They should also be descriptive. Single character variables and uncommon
 > abbreviations should generally be avoided.
 
-*Right:*
+*Right*
 
 ```js
 var adminUser = db.query('SELECT * FROM users ...');
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var admin_user = db.query('SELECT * FROM users ...');
 ```
 
@@ -462,16 +468,16 @@ var admin_user = db.query('SELECT * FROM users ...');
 
 > Class names should be capitalized using `UpperCamelCase`.
 
-*Right:*
+*Right*
 
 ```js
 function BankAccount() {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 function bank_Account() {
 }
 ```
@@ -481,7 +487,7 @@ function bank_Account() {
 
 > Constants should be declared as regular variables or static class properties, using all uppercase letters.
 
-*Right:*
+*Right*
 
 ```js
 var SECOND = 1 * 1000;
@@ -490,9 +496,9 @@ function File() { }
 File.FULL_PERMISSIONS = 0777;
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 const SECOND = 1 * 1000;
 
 function File() { }
@@ -504,16 +510,16 @@ File.fullPermissions = 0777;
 
 > For boolen checks and conditions use an underscore and lowerCamelCase to name your variable.
 
-*Right:*
+*Right*
 
 ```js
 var _isOpen = element.hasClass('is-open');
 function _hasPrivilege( user ) { }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var open = element.hasClass('is-open');
 function return-privilege( user ) { }
 ```
@@ -523,7 +529,7 @@ function return-privilege( user ) { }
 
 > Use trailing commas and put *short* declarations on a single line. Only quote keys when your interpreter complains:
 
-*Right:*
+*Right*
 
 ```js
 var a = ['hello', 'world'];
@@ -533,9 +539,9 @@ var b = {
 };
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var a = [
 	'hello', 'world'
 ];
@@ -549,7 +555,7 @@ var b = {"weird": 'whitespace'
 
 > Use the triple equality operator as it will work just as expected and adds a level of confidence.
 
-*Right:*
+*Right*
 
 ```js
 var a = 0;
@@ -559,9 +565,9 @@ if(a !== '') {
 
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var a = 0;
 if(a != '') {
 	console.log('losing');
@@ -573,7 +579,7 @@ if(a != '') {
 
 > The ternary operator should not be used on a single line. Split it up into multiple lines instead.
 
-*Right:*
+*Right*
 
 ```js
 var foo = (a === b)
@@ -581,9 +587,9 @@ var foo = (a === b)
 	: 2;
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 var foo = (a === b) ? 1 : 2;
 ```
 
@@ -592,7 +598,7 @@ var foo = (a === b) ? 1 : 2;
 
 > Do not extend the prototype of native JavaScript objects. Your future self will be forever grateful.
 
-*Right:*
+*Right*
 
 ```js
 var a = [];
@@ -601,9 +607,9 @@ if(!a.length) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 Array.prototype.empty = function() {
 	return !this.length;
 }
@@ -619,7 +625,7 @@ if(a.empty()) {
 
 > Any non-trivial conditions should be assigned to a descriptively named variable or function:
 
-*Right:*
+*Right*
 
 ```js
 var _isValidPassword = password.length >= 4 && /^(?=.*\d).{4,}$/.test(password);
@@ -629,9 +635,9 @@ if(isValidPassword) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 if(password.length >= 4 && /^(?=.*\d).{4,}$/.test(password)) {
 	console.log('losing');
 }
@@ -648,7 +654,7 @@ if(password.length >= 4 && /^(?=.*\d).{4,}$/.test(password)) {
 
 To avoid deep nesting of if-statements, always return a function's value as early as possible.
 
-*Right:*
+*Right*
 
 ```js
 function _isPercentage(val) {
@@ -664,9 +670,9 @@ function _isPercentage(val) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 function _isPercentage(val) {
 	if(val >= 0) {
 		if(val < 100) {
@@ -696,7 +702,7 @@ function _isPercentage(val) {
 
 > Feel free to give your closures a name. It shows that you care about them, and will produce better stack traces, heap and cpu profiles.
 
-*Right:*
+*Right*
 
 ```js
 req.on('end', function onEnd() {
@@ -704,9 +710,9 @@ req.on('end', function onEnd() {
 });
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 req.on('end', function() {
 	console.log('losing');
 });
@@ -717,7 +723,7 @@ req.on('end', function() {
 
 > Use closures, but don't nest them. Otherwise your code will become a mess.
 
-*Right:*
+*Right*
 
 ```js
 setTimeout(function() {
@@ -729,9 +735,9 @@ function afterConnect() {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 setTimeout(function() {
 	client.connect(function() {
 		console.log('losing');
@@ -745,7 +751,7 @@ setTimeout(function() {
 > Use slashes for both single line and multi line comments. Try to write comments that explain higher level mechanisms or clarify difficult segments of your
 > code. Don't use comments to restate trivial things.
 
-*Right:*
+*Right*
 
 ```js
 // 'ID_SOMETHING=VALUE' -> ['ID_SOMETHING=VALUE'', 'SOMETHING', 'VALUE']
@@ -764,9 +770,9 @@ if (isSessionValid) {
 }
 ```
 
-*Wrong:*
+*:heavy_exclamation_mark: Wrong*
 
-```js
+```none
 /* Execute a regex */
 var matches = item.match(/ID_([^\n]+)=([^\n]+)/));
 
@@ -788,6 +794,8 @@ if (isSessionValid) {
 
 > Crazy stuff that you will probably never need. Stay away from it.
 
+**[⬆ back to top](#content)**
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -795,3 +803,7 @@ if (isSessionValid) {
 # Angular
 
 _coming soon_
+
+**[⬆ back to top](#content)**
+
+# };
