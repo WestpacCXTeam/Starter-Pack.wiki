@@ -339,7 +339,7 @@ target: {
 }
 ```
 
-_Consider this [scientific research][http://news.ycombinator.com/item?id=1547647]._
+_Consider this [scientific research](http://news.ycombinator.com/item?id=1547647)._
 
 
 **160 characters per line**
