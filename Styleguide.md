@@ -802,7 +802,7 @@ if (isSessionValid) {
 
 # Angular
 
-_coming soon_
+Please refer to this [Angular Style Guide](https://github.com/johnpapa/angular-styleguide) for more information.
 
 **[⬆ back to top](#content)**
 
