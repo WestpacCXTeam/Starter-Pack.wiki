@@ -90,7 +90,7 @@ Styleguide
 *Right*
 
 ```HTML
-<button class="action-btn js-action">Click here!</button
+<button class="action-btn js-action">Click here!</button>
 ```
 
 *:heavy_exclamation_mark: Wrong*
@@ -253,7 +253,7 @@ _Note the above example also seperates concerns between model and view by using 
 *Right*
 
 ```css
-.headeline
+.headline
 .mapbox
 ```
 
