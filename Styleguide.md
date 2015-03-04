@@ -387,7 +387,7 @@ if(true)
 ```
 
 
-**No spaces between conditions and it's braces**
+**One space between conditions and its opening brace**
 
 > Your opening braces go on the same line as the statement.
 
