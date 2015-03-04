@@ -71,7 +71,7 @@ Styleguide
 
 ```html
 <h1>
-	<img alt=Company src=logo.png>
+	<img alt=Company src="logo.png">
 </h1>
 ```
 
@@ -80,7 +80,7 @@ Styleguide
 ```none
 <h1>
 	<figure>
-		<img alt=Company src=logo.png>
+		<img alt=Company src="logo.png">
 	</figure>
 </h1>
 ```
@@ -109,14 +109,18 @@ _Note the above example also seperates concerns between model and view by using 
 
 ```html
 <!doctype html>
-<html lang=en>
-	<meta charset=utf-8>
-	<title>Contact</title>
-	<link rel=stylesheet href=style.css>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Contact</title>
+		<link rel=stylesheet href=style.css>
+	</head>
+	<body>
 
-	<h1>Contact me</h1>
-	<input type=email placeholder=you@email.com required>
-	<script src=main.js></script>
+		<h1>Contact me</h1>
+		<input type="email" placeholder="you@email.com" required>
+		<script src="main.j"s></script>
+	</body>
 </html>
 ```
 
@@ -170,8 +174,8 @@ _Note the above example also seperates concerns between model and view by using 
 
 ```html
 <!doctype html>
-<html lang=en>
-	<meta charset=utf-8>
+<html lang="en">
+	<meta charset="utf-8">
 	<title>Hello, world.</title>
 </html>
 ```
@@ -195,18 +199,18 @@ _Note the above example also seperates concerns between model and view by using 
 
 ```html
 <!doctype html>
-<meta charset=utf-8>
+<meta charset="utf-8">
 <title>Hello, world.</title>
 <p>...</p>
-<script src=analytics.js></script>
+<script src="analytics.js"></script>
 ```
 
 *:heavy_exclamation_mark: Wrong*
 
 ```none
 <!doctype html>
-<meta charset=utf-8>
-<script src=analytics.js></script>
+<meta charset="utf-8">
+<script src="analytics.js"></script>
 <title>Hello, world.</title>
 <p>...</p>
 ```
