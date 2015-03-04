@@ -71,7 +71,7 @@ Styleguide
 
 ```html
 <h1>
-	<img alt=Company src="logo.png">
+	<img alt="Company" src="logo.png">
 </h1>
 ```
 
@@ -80,7 +80,7 @@ Styleguide
 ```none
 <h1>
 	<figure>
-		<img alt=Company src="logo.png">
+		<img alt="Company" src="logo.png">
 	</figure>
 </h1>
 ```
@@ -113,13 +113,13 @@ _Note the above example also seperates concerns between model and view by using 
 	<head>
 		<meta charset="utf-8">
 		<title>Contact</title>
-		<link rel=stylesheet href=style.css>
+		<link rel="stylesheet" href="style.css">
 	</head>
 	<body>
 
 		<h1>Contact me</h1>
 		<input type="email" placeholder="you@email.com" required>
-		<script src="main.j"s></script>
+		<script src="main.js"></script>
 	</body>
 </html>
 ```
@@ -128,16 +128,16 @@ _Note the above example also seperates concerns between model and view by using 
 
 ```none
 <!doctype html>
-<html lang=en>
+<html lang="en">
 	<head>
-		<meta http-equiv=Content-Type content="text/html; charset=utf-8" />
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 		<title>Contact</title>
-		<link rel=stylesheet href=style.css type=text/css />
+		<link rel="stylesheet" href="style.css" type="text/css" />
 	</head>
 	<body>
 		<h1>Contact me</h1>
-		<input type=email placeholder=you@email.com required=required />
-		<script src=main.js type=text/javascript></script>
+		<input type="email" placeholder="you@email.com" required="required" />
+		<script src="main.js" type="text/javascript"></script>
 	</body>
 </html>
 ```
