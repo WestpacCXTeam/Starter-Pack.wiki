@@ -6,6 +6,7 @@ Styleguide
 
 # Content
 * [General](#general)
+* [Common pitfalls](#common-pitfalls)
 * [HTML](#html)
 * [Less](#less)
 * [Javascript](#javascript)
@@ -17,12 +18,205 @@ Styleguide
 
 # General
 
+**Tips**
+
 * Use tabs for indentation
 * Use UNIX-style newlines `\n`.
 * Avoid trailing whitespace.
 * Use as much whitespace as you can to make code human readable
 * Use comments and extensively document your code
 * Encode all your documents in UTF8
+
+**[⬆ back to top](#content)**
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Common pitfalls
+
+**Concatenation and position**
+
+> Concatenate all CSS and JS files into as little files as possible while still keeping your environment maintainable. JS should not be in the head as it
+> will block your page from rendering until it is fully loaded.
+
+*Right*
+
+```html
+<html>
+	<head>
+		<link href="assets/theme/css/theme.min.css" rel="stylesheet" type="text/css">
+		<link href="assets/css/site.min.css" rel="stylesheet" type="text/css">
+	</head>
+	<body>
+		content
+
+		<script src="assets/theme/js/theme.min.js" type="text/javascript"></script>
+		<script src="assets/js/site.js" type="text/javascript"></script>
+	</body>
+</html>
+```
+
+*:heavy_exclamation_mark: Wrong*
+
+```none
+<html>
+	<head>
+		<link href="assets/theme/css/theme.min.css" rel="stylesheet" type="text/css">
+		<link href="assets/css/site.css" rel="stylesheet" type="text/css">
+		<link href="assets/css/header.css" rel="stylesheet" type="text/css">
+		<link href="assets/css/footer.css" rel="stylesheet" type="text/css">
+		<link href="assets/css/footer.css" rel="stylesheet" type="text/css">
+		<script src="assets/theme/js/theme.min.js" type="text/javascript"></script>
+		<script src="assets/js/site.js" type="text/javascript"></script>
+		<script src="assets/js/someotherscript.js" type="text/javascript"></script>
+	</head>
+	<body>
+		content
+
+		<script src="assets/theme/js/theme.min.js" type="text/javascript"></script>
+		<script src="assets/js/functions.js" type="text/javascript"></script>
+	</body>
+</html>
+```
+
+_Put your JS files right before the closing `body` tag._
+
+**Minification**
+
+> All JS and CSS files need to be minified for production. This means no unnecessary white space, long variable names or comments to keep the
+> size down and performance up.
+
+*Right*
+
+```css
+#wrapper{width:100%}.header{text-align:center;position:relative}.img-banner{width:100%;height:100%}.overlay{position:absolute;top:0;left:0;margin:0 auto}
+```
+
+*:heavy_exclamation_mark: Wrong*
+
+```none
+#wrapper{
+	width: 100%;
+}
+/* Header portion with usage and other comments */
+	.header{
+		text-align: center;
+		position: relative;
+	}
+		.img-banner{
+			width: 100%;
+			height: 100%;
+		}
+	.overlay {
+		position: absolute;
+		top: 0;
+		/* width: 980px; */
+		left: 0;
+		margin: 0 auto;
+	}
+```
+
+*Right*
+
+```js
+"use strict";var App=function(){return{debugging:function(n,o){console.log(n+o)}}}();
+```
+
+*:heavy_exclamation_mark: Wrong*
+
+```none
+'use strict';
+
+
+var App = (function() {
+
+	//------------------------------------------------------------------------------------------------------------------------------------------------------------
+	// settings
+	//------------------------------------------------------------------------------------------------------------------------------------------------------------
+	return {
+
+		//----------------------------------------------------------------------------------------------------------------------------------------------------------
+		// debugging prettiness
+		//
+		// text  {string}   Text to be printed to debugger
+		// code  {keyword}  What kind of urgency: report,error,interaction
+		//----------------------------------------------------------------------------------------------------------------------------------------------------------
+		debugging: function( text, code ) {
+
+			console.log( text + code );
+
+		}
+
+	}
+
+}());
+```
+
+**Inline JS**
+
+> Inlining JS makes maintenance very difficult plus each `<script>` tag will block the browser from rendering anything below until the JavaScript is executed.
+> Please do not inline your JS. Put it into a file and reference it at the bottom of the page.
+
+*Right*
+
+```html
+<body>
+	<main class="container">
+		<div class="row">
+			<div class="col-sm-12">
+				<a class="btn btn-soft" href="?more-info">More info</a>
+			</div>
+		</div>
+	</main>
+
+	<script src="js/functions.js" type="text/javascript"></script>
+</body>
+```
+
+*:heavy_exclamation_mark: Wrong*
+
+```none
+<body>
+	<main class="container">
+		<div class="row">
+			<div class="col-sm-12">
+				<a class="btn btn-soft" href="?more-info">More info</a>
+
+				<script>
+					$("body").css("visibility", "hidden");
+					var locURL = location.href;
+					var splitUrl = locURL.split('/');
+
+					moreCode() {
+						var foo;
+					}
+				</script>
+			</div>
+		</div>
+	</main>
+</body>
+```
+
+**Polyfills**
+
+> Please don't use polyfills for rounded corners, CSS animations or other embellishments for older browsers. This just puts more constraints on modern browsers
+> with little to no difference to the actual usability of the elements.
+
+**Animations**
+
+> Always try to use CSS3 animations and trigger them with your JS. This will take advantage of CSS3s native animation(hardware acceleration) speed
+> and keep older browsers/devices free of process-intensive animation-clutter.
+
+**Javascript**
+
+> Try to use as little as possible and make sure your site works with JS disabled. Provide at least useful paths to non-JS users.
+
+**Less important**
+
+> Please don't use any `!important` rules in your CSS as each of those rules trigger the browser to rerender the page, slowing down your site.
+> It also makes it hard to maintain your selectors. Relying on specificity helps you maintain your code and helps the browser render your styles in order
+> of importance.
 
 **[⬆ back to top](#content)**
 
