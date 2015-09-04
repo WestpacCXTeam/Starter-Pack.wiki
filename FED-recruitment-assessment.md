@@ -41,7 +41,6 @@ The following skills are required to work with the Starter Pack and the GUI:
   [![Design to be recreated](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)
 
 1. Refer to the [GUI](http://gel.westpacgroup.com.au/GUI/) for the specifics of these components.  
-  _The GUI is based on [Bootstrap](http://getbootstrap.com/) and works very similar._
 
 1. Create some extra CSS in the provided less files.  
   _This will help you prepare for real world applications and websites you might build with the GUI._
