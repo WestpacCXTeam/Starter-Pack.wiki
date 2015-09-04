@@ -40,7 +40,7 @@ The following skills are required to work with the Starter Pack and the GUI:
 1. Look at the image and create an index.html file with the components.
   [![Design to be recreated](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)](https://raw.githubusercontent.com/WestpacCXTeam/Starter-Pack/master/test.jpg)
 
-1. Refer to the [GUI](http://info.westpac.com.au/cx/GEL/GUI/) for the specifics of these components.  
+1. Refer to the [GUI](http://gel.westpacgroup.com.au/GUI/) for the specifics of these components.  
   _The GUI is based on [Bootstrap](http://getbootstrap.com/) and works very similar._
 
 1. Create some extra CSS in the provided less files.  
